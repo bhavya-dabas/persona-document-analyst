@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "input_documents": [
+      "E0H1CM114.pdf",
+      "E0CCG5S312.pdf",
+      "STEMPathwaysFlyer.pdf"
+    ],
+    "persona": "Consultant who writes bids for library projects",
+    "job_to_be_done": "Find how proposals are evaluated, the deadlines, and the funding",
+    "processing_timestamp": "2027-01-01T12:50:45+00:00"
+  },
+  "extracted_sections": [
+    {
+      "document": "E0H1CM114.pdf",
+      "section_title": "Approach and Specific Proposal Requirements",
+      "importance_rank": 1,
+      "page_number": 7,
+      "score": 0.215
+    },
+    {
+      "document": "E0H1CM114.pdf",
+      "section_title": "Evaluation and Awarding of Contract",
+      "importance_rank": 2,
+      "page_number": 8,
+      "score": 0.202
+    },
+    {
+      "document": "E0H1CM114.pdf",
+      "section_title": "Appendix A: ODL Envisioned Phases & Funding",
+      "importance_rank": 3,
+      "page_number": 9,
+      "score": 0.188
+    },
+    {
+      "document": "E0H1CM114.pdf",
+      "section_title": "Funding Source",
+      "importance_rank": 4,
+      "page_number": 10,
+      "score": 0.148
+    },
+    {
+      "document": "E0H1CM114.pdf",
+      "section_title": "For each Ontario library it could mean:",
+      "importance_rank": 5,
+      "page_number": 6,
+      "score": 0.14
+    }
+  ],
+  "subsection_analysis": [
+    {
+      "document": "E0H1CM114.pdf",
+      "section_title": "Approach and Specific Proposal Requirements",
+      "refined_text": "The firm/consultant (or proposed team of consultants) will be expected to work closely with the ODL Steering Committee. Terms of reference for the Committee are in the appendix. Given the consultative nature of this business planning process, the firm/consultant will also be expected to travel and communicate regularly with various stakeholders as well as with electronic resource publishers/vendors. The proposal should include the following information: a) name of the firm/consultant b) names of those individuals who will be engaged in this project, their specific responsibilities on this project and relevant experience/qualifications c) description of similar engagements that highlight the firm’s experience in business planning and building stakeholder commitment d) references with details of work completed for these references e) description of the approach that will be used for completing the business plan,",
+      "page_number": 7
+    },
+    {
+      "document": "E0H1CM114.pdf",
+      "section_title": "Evaluation and Awarding of Contract",
+      "refined_text": "not necessarily be awarded to the lowest bidder. We reserve the right not to award the contract to any of the bidders responding to this RFP and we may seek further response. Specifically, proposals will be evaluated proposals according to the following criteria: Quality of the proposal /approach outlined for undertaking the business planning process Demonstrated experience Cost, including expenses Timeline and projected completion date Other relevant factors as determined by the ODL Steering Committee Questions regarding this RFP should be directed by e-mail only to Michael Ridley (mridley@uoguelph.ca). Bidders are asked not to contact any other member of the ODL Catalyst Team or the ODL Steering Committee.",
+      "page_number": 8
+    },
+    {
+      "document": "E0H1CM114.pdf",
+      "section_title": "Appendix A: ODL Envisioned Phases & Funding",
+      "refined_text": "library stakeholders and other interested parties as a means to quickly jumpstart the ODL. The seed money requested will allow libraries to realign their budgets and services as the infrastructure and content of the ODL is created and secured. Some of the funding will be new money, although there is every indication that existing budgets and methods of operating may be modified as a result of recommendations. During this phase the polices, procedures, governance structures and accountability mechanisms of the ODL will be put in place. Pilot projects will be initiated, evaluated and expanded. Information resources will be identified, contracts for these resources will be negotiated and resources will be made deployed through the ODL. Regular evaluation during this phase will ensure the ODL is",
+      "page_number": 9
+    },
+    {
+      "document": "E0H1CM114.pdf",
+      "section_title": "Funding Source",
+      "refined_text": "A $50M budget leverages the consortium buying power of the province’s libraries to secure the best prices for information resources, the widest accessibility and the most favourable contracts. A budget of this nature will ensure a core digital collection of sufficient scope and coverage to address a substantial amount of the wide and diverse information and learning needs of the citizens of Ontario (an overview of the nature of the ODL digital collection is appended). The proposed ODL expenditures in 2006 represent an investment of $5.00 per citizen. It is important to recognize that every new dollar per citizen invested in the Ontario Digital Library has a double benefit: it supports a province-wide library of high quality information resources and it",
+      "page_number": 10
+    },
+    {
+      "document": "E0H1CM114.pdf",
+      "section_title": "For each Ontario library it could mean:",
+      "refined_text": "One point of entry for themselves and their clientele to quality electronic resources and services that support and enhance their collections, programs and services The opportunity to show case their local community, collections, services, and expertise The opportunity to gain from the provincial, collaborative partnership in order to provide a seamless gateway to digital resources and services",
+      "page_number": 6
+    }
+  ]
+}

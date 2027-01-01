@@ -1,0 +1,25 @@
+[project]
+name = "persona-document-analyst"
+version = "1.0.0"
+description = "Ranks the sections of a set of PDFs for a reader and the job they must do"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "scikit-learn>=1.5",
+    "snowballstemmer>=2.2",
+    "pdf-outline-extractor @ git+https://github.com/bhavya-dabas/pdf-outline-extractor@6ae5926d2bca8998774d068848f6ea4ac4129747",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+persona-analyst = "persona_analyst.__main__:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["persona_analyst"]
