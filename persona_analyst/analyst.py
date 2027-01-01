@@ -4,6 +4,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 from pdf_outline import extract_sections
+from pdfminer.pdfexceptions import PDFException
 
 from .ranking import similarity
 
@@ -15,7 +16,8 @@ PASSAGE_WORDS = 120
 def analyse(request, pdf_folder, top=5):
     """Return the most relevant sections for request["persona"] and its job.
 
-    Raises FileNotFoundError if a listed PDF is missing.
+    Raises FileNotFoundError if a listed PDF is missing, and ValueError
+    if one cannot be read.
     """
     role = request["persona"]["role"]
     task = request["job_to_be_done"]["task"]
@@ -59,7 +61,10 @@ def analyse(request, pdf_folder, top=5):
 def _read_sections(path):
     if not path.is_file():
         raise FileNotFoundError(f"PDF not found: {path}")
-    _, sections = extract_sections(path)
+    try:
+        _, sections = extract_sections(path)
+    except PDFException as error:
+        raise ValueError(f"cannot read {path}: {error or type(error).__name__}") from error
     # A heading with nothing below it, such as a chapter title, has nothing to read.
     return [{**s, "document": path.name} for s in sections if s["text"].strip()]
 

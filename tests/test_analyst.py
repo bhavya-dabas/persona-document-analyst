@@ -58,6 +58,12 @@ def test_missing_pdf_is_an_error():
         analyse(request("missing.pdf"), EXAMPLES / "pdfs")
 
 
+def test_damaged_pdf_is_an_error(tmp_path):
+    (tmp_path / "bad.pdf").write_text("not a pdf")
+    with pytest.raises(ValueError, match="bad.pdf"):
+        analyse(request("bad.pdf"), tmp_path)
+
+
 def test_command_writes_the_committed_example(tmp_path):
     output = tmp_path / "result.json"
     assert main([str(EXAMPLES / "library_bid.json"), "--output", str(output)]) == 0

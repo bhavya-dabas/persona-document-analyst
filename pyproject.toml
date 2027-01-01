@@ -8,7 +8,7 @@ requires-python = ">=3.11"
 dependencies = [
     "scikit-learn>=1.5",
     "snowballstemmer>=2.2",
-    "pdf-outline-extractor @ git+https://github.com/bhavya-dabas/pdf-outline-extractor@6ae5926d2bca8998774d068848f6ea4ac4129747",
+    "pdf-outline-extractor @ git+https://github.com/bhavya-dabas/pdf-outline-extractor@ae89b1419ec4be974bf43f6739581545424960f3",
 ]
 
 [project.optional-dependencies]

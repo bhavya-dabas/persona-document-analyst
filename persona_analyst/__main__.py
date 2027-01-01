@@ -26,7 +26,7 @@ def main(argv=None):
     except KeyError as error:
         print(f"error: {args.request} has no {error}", file=sys.stderr)
         return 1
-    except (OSError, json.JSONDecodeError) as error:
+    except (OSError, ValueError) as error:
         print(f"error: {error}", file=sys.stderr)
         return 1
 
