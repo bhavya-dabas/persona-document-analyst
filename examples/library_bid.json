@@ -1,0 +1,9 @@
+{
+  "documents": [
+    { "filename": "E0H1CM114.pdf" },
+    { "filename": "E0CCG5S312.pdf" },
+    { "filename": "STEMPathwaysFlyer.pdf" }
+  ],
+  "persona": { "role": "Consultant who writes bids for library projects" },
+  "job_to_be_done": { "task": "Find how proposals are evaluated, the deadlines, and the funding" }
+}

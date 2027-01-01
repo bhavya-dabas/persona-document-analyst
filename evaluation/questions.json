@@ -1,0 +1,10 @@
+[
+  { "role": "Consultant who writes bids", "task": "Find how proposals are evaluated and the contract is awarded", "answer": "Evaluation and Awarding of Contract" },
+  { "role": "Project manager", "task": "Find the deadlines for the reports and the business plan", "answer": "Milestones" },
+  { "role": "Finance officer", "task": "Find the yearly cost and who pays for it", "answer": "Funding Source" },
+  { "role": "Student", "task": "Find which electronic resources the digital library will offer", "answer": "Appendix C: ODL’s Envisioned Electronic Resources" },
+  { "role": "Software tester", "task": "Find the entry requirements for the agile tester exam", "answer": "2.4 Entry Requirements" },
+  { "role": "Training manager", "task": "Find how long the agile tester course takes", "answer": "2.5 Structure and Course Duration" },
+  { "role": "Course author", "task": "Find the learning objectives of the syllabus", "answer": "2.3 Learning Objectives" },
+  { "role": "Parent", "task": "Find which science courses the school offers", "answer": "Science" }
+]
